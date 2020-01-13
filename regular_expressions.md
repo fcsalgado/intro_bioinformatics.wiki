@@ -14,7 +14,7 @@ Wildcard: Caracter especial que representa una variedad específica de caractere
 
 ## Primer ejercicio
 1. Abran el editor de texto Atom y teclea `crtl + f`. Aparecerá la barra de búsqueda y remplazo:
-![barra](/home/fabian/Documents/bioinformatics_urosario/images/barra.png)
+![barra](https://raw.githubusercontent.com/fcsalgado/bioinformatics_urosario/master/images/barra.png)
 y activa los simbolos `.*` y `Aa`
 
 2. Usando la barra de busqueda y remplazo conviertan el siguiente nombre científico `Gasteracantha cancriformis` en `G. cancriformis` ¿Cómo lo hicieron?
