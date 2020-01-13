@@ -40,7 +40,7 @@ Imagina que quieres borrar las letras N,S,E y W de las siguientes coordenadas
 -18 12'S -142 42'W
 ```
 ¿Cúal es la solución?
-- Una opción es buscar cada letra de manera independiente, pero recuerda que si algo se está repitiendo muchas veces es por que algo estás haciendo mal
+- Una opción es buscar cada letra de manera independiente, pero recuerda que si algo se está repitiendo muchas veces es porque algo estamos haciendo mal
 - La otra opción es usar el `\w`, recuerda que esta opción tambien remplaza números, ¿Qué hacemos?
 
 ## Tercer ejercicio
@@ -50,11 +50,24 @@ Vamos ahora a aprender a capturar texto, ¡esto es fundamental! para ello usarem
 Imagina que tienes esta lista de elementos:
 
 ```
-5th
-4th
-2nd
-6th
+5to
+4to
+2do
+1ro
 ```
-y deseas que darte solo con los número y borrar las letras. ¿Cómo capturas todos los elementos de cada fila?
+y deseamos quedarnos solo con los número y borrar las letras. para ellos debemos resolver ¿Cómo capturas todos los elementos de cada fila?
 
-Estando ya capturados, utilicen los parentesis para separar el elemento que quieren. Ahora
+Estando ya capturados, utilicen los parentesis para separar el elemento que quieren. Ahora en la casilla de remplazo usen el siguiente término: `$1` ¿Funcionó? ¿Qué significará el número?
+
+Ahora pulsen `ctrl + z` para volver al texto original
+
+Para capturar dos partes del texto utilzaremos ahora la siguiente nomenclatura: `(\w)\w(\w\w)` y remplazaremos con los siguiente `$1$2` ¿Cambió en algo?
+
+Ahora quiero que nuestro texto original, quede de la siguiente forma:
+`Orden de llegada: <Número>`
+
+¿Cómo lo harían?
+
+## Cuarto ejercicio
+
+Ahora conoceremos un nuevo simbolo que es amigo (parcero) de los wildcards y es el simbolo más (`+`), que simboliza que el mismo tipo de termino de interés debe estar más de una vez consecutiva.
