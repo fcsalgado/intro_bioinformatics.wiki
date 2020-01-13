@@ -15,14 +15,46 @@ Wildcard: Caracter especial que representa una variedad específica de caractere
 ## Primer ejercicio
 1. Abran el editor de texto Atom y teclea `crtl + f`. Aparecerá la barra de búsqueda y remplazo:
 ![barra](https://raw.githubusercontent.com/fcsalgado/bioinformatics_urosario/master/images/barra.png)
-y activa los simbolos `.*` y `Aa`
+y activa el simbolo `.*`
 
 2. Usando la barra de busqueda y remplazo conviertan el siguiente nombre científico `Gasteracantha cancriformis` en `G. cancriformis` ¿Cómo lo hicieron?
 
-3. Ahora usando el mismo método de busqueda/remplazo transformen los siguiente nombres científicos,  `Gasteracantha cancriformis Macracantha arcuata Austracantha minax` Ahora si fue más difícil, ¿No?
+3. Ahora usando el mismo método de busqueda/remplazo transformen los siguiente nombres científicos,  `
+```
+ Gasteracantha cancriformis
+ Macracantha arcuata
+ Austracantha minax
+ ```
+ Ahora si fue más difícil, ¿No?
 
 4. Hagamos el último intento con `Ameiva ameiva`. Imposible!
 
 Usarán ahora su primer wildcard: `\w` . este wildcard representa cualquier número (0-9), letra (A-z) y guión bajo ( _ ). Veamos como trabaja
 
 ## Segundo ejercicio
+
+Imagina que quieres borrar las letras N,S,E y W de las siguientes coordenadas
+
+```
++42 56'N +018 12'E
+-18 12'S -142 42'W
+```
+¿Cúal es la solución?
+- Una opción es buscar cada letra de manera independiente, pero recuerda que si algo se está repitiendo muchas veces es por que algo estás haciendo mal
+- La otra opción es usar el `\w`, recuerda que esta opción tambien remplaza números, ¿Qué hacemos?
+
+## Tercer ejercicio
+
+Vamos ahora a aprender a capturar texto, ¡esto es fundamental! para ello usaremos los `()` y el símbolo `$` seguido de números, ya veremos cómo.
+
+Imagina que tienes esta lista de elementos:
+
+```
+5th
+4th
+2nd
+6th
+```
+y deseas que darte solo con los número y borrar las letras. ¿Cómo capturas todos los elementos de cada fila?
+
+Estando ya capturados, utilicen los parentesis para separar el elemento que quieren. Ahora
