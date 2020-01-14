@@ -70,4 +70,51 @@ Ahora quiero que nuestro texto original, quede de la siguiente forma:
 
 ## Cuarto ejercicio
 
-Ahora conoceremos un nuevo simbolo que es amigo (parcero) de los wildcards y es el simbolo más (`+`), que simboliza que el mismo tipo de termino de interés debe estar más de una vez consecutiva.
+Ahora conoceremos un nuevo simbolo que es amigo (parcero) de los wildcards y es el simbolo más (`+`), que simboliza que el mismo tipo de termino de interés debe estar más de una vez consecutiva. por ejemplo `\w+`
+
+Volvamos al primer ejercicio, tomen la lista de especies y piensen en una forma de capturar la primera letra de cada género, luego el resto del género. ¿Cómo lo harían?
+
+Nota: Recuerden usar todo lo que hemos aprendido.
+
+## Quinto ejercicio
+
+Ahora con el input del primer ejercicio obtengan el siguiente resultado:
+
+```
+Gasteracantha cancriformis G. cancriformis
+Macracantha arcuata M. arcuata
+Austracantha minax A. minax
+```
+¿Qué tal les fue?
+
+## Sexto ejercicio
+
+Ahora hablemos de los caracteres especiales. ¿Qué sucede si me encuentro con cosas como * o () o &. ¿Cómo los capturo?, bueno para eso vamos usar el backslash. Por ejemplo, si quiero capturar una `,` voy a ahacerlo de la siguiente forma `\,`
+
+Ahora usen la siguiente frase:
+
+`“What speaks to the soul, escapes our measurements.” (Alexander von humboldt)`
+
+Y combiertanla en la siguiente:
+
+`“our measurements speaks to the soul” humboldt.`
+
+¿Cómo lo harían?
+
+## Septimo ejercicio
+
+¿ y existen otros wildcards?, ¡Por supuersto que si! una muy buena lista de wildcards los pueden encontrar en este [link](http://practicalcomputing.org/files/PCfB_Appendices.pdf), de un muy buen libro que se los recomiendo, se llama **Practical computing for biologist**
+
+Lo que vamos a hacer ahora es que usando esta lista de referencia, ustedes van a transformar este [archivo fasta](https://www.ncbi.nlm.nih.gov/popset/1497464918), de tal manera que los encabezados que son así
+
+`>MH258555.1 Gasteracantha cancriformis isolate SEQ01 cytochrome oxidase subunit 1 gene, partial cds; mitochondrial`
+
+Queden así:
+
+`>MH258555.1_G.cancriformis_SEQ01_COI_mitochondrial`
+
+¡Esperen!
+
+También quiero que solo queden los primeros 100 pares de bases. Cuando terminen, me muestran cómo lo hicieron.
+
+¡Buena suerte! :neckbeard:
