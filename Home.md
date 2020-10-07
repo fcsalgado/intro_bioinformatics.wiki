@@ -1,3 +1,3 @@
 ## Wiki
 
-A la izquierda encontrarán todas las prácticas de este semestre
+A la derecha encontrarán todas las prácticas de este semestre
